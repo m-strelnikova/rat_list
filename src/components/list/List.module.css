@@ -1,0 +1,43 @@
+body {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.people_list {
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: 10px auto;
+}
+
+.people_list_card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 200px;
+    padding: 7px 12px;
+    margin: 15px auto;
+    background-color: rgb(231, 227, 197);
+    border-radius: 10px;
+
+    &:hover {
+        background-color: rgb(229, 221, 186);
+        font-weight: 550;
+    }
+
+}
+
+.people_list_card button {
+    padding: 0px 12px;
+    background-color: white;
+    border: none;
+    border-radius: 7px;
+    outline: none;
+    height: fit-content;
+}
+
+.people_list_card button:hover {
+    background-color: rgb(252, 245, 245);
+}
